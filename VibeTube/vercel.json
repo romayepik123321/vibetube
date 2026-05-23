@@ -1,0 +1,13 @@
+{
+    "buildCommand": "npm run build",
+    "outputDirectory": ".svelte-kit/output",
+    "framework": "sveltekit",
+    "functions": {
+        "api/**/*.ts": {
+            "runtime": "nodejs20.x"
+        }
+    },
+    "env": {
+        "DATABASE_URL": "@database_url"
+    }
+}
